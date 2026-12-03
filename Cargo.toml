@@ -28,7 +28,7 @@ unicode-segmentation = "1.13.3"
 # neue Crate: windows-sys 0.61.2 steckt über anstream schon in Cargo.lock, mit denselben
 # Features.
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_System_Console"] }
+windows-sys = { version = "=0.101.0", features = ["Win32_Foundation", "Win32_System_Console"] }
 
 [dev-dependencies]
 assert_cmd = "2.2.2"
